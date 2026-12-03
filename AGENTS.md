@@ -18,7 +18,11 @@ Cross-cutting changes also need (mirrors `.github/workflows/test.yml`):
 ```bash
 python -m pytest feat/low_cost_skill/tests -v
 python -W error::ResourceWarning -m pytest plugin/ -v
-python -m unittest skills/adaptive-local-memory/scripts/test_memory.py -v
+npm ci
+npm run build:all
+npm run typecheck:all
+npm run test:all
+npm audit --audit-level=high
 ```
 
 `examples/backend/express` has its own locked suite (`npm ci`, `npm test`, `npm audit --audit-level=high`). `feat/low_cost_skill/` is a separate POC, not engine wiring — never import it from `src/`.

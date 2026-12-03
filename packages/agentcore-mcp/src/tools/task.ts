@@ -18,7 +18,7 @@ export const startTaskTool: ToolDefinition = {
     files: z.array(z.string()).default([]).describe('Input files'),
     repository: z.string().optional().describe('Repository path'),
     taskId: z.string().optional().describe('Optional task ID'),
-    metadata: z.record(z.unknown()).optional().describe('Additional metadata')
+    metadata: z.record(z.string(), z.unknown()).optional().describe('Additional metadata')
   }),
   risk: 'external',
   requiresApproval: false,

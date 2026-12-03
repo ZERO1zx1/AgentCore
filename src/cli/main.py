@@ -132,7 +132,7 @@ def main():
 
         try:
             with log_path.open("w", encoding="utf-8", errors="replace") as log_file:
-                process = subprocess.Popen(
+                with subprocess.Popen(
                     command,
                     cwd=args.repo,
                     stdout=subprocess.PIPE,
@@ -140,12 +140,12 @@ def main():
                     text=True,
                     encoding="utf-8",
                     errors="replace",
-                )
-                assert process.stdout is not None
-                for line in process.stdout:
-                    print(line, end="")
-                    log_file.write(line)
-                exit_code = process.wait()
+                ) as process:
+                    assert process.stdout is not None
+                    for line in process.stdout:
+                        print(line, end="")
+                        log_file.write(line)
+                    exit_code = process.wait()
         except OSError as exc:
             exit_code = -1
             with log_path.open("w", encoding="utf-8") as log_file:

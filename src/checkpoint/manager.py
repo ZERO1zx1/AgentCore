@@ -2,10 +2,13 @@
 Manages atomic unit checkpoints, git status/commits, and manifest persistence.
 """
 import os
-import json
-from typing import Dict, Any, Optional
+import logging
+from typing import Optional
 from src.checkpoint.manifest import TaskManifest
 from src.output.artifact_manager import sanitize_filename
+
+logger = logging.getLogger(__name__)
+
 
 class CheckpointManager:
     def __init__(self, checkpoint_dir: str = ".agentcore/checkpoints", max_manifests: int = 100,
@@ -39,36 +42,41 @@ class CheckpointManager:
             checkpoint_dir = os.path.dirname(protected_path) if protected_path else self.private_task_root
         else:
             checkpoint_dir = self.checkpoint_dir
-        manifests = [os.path.join(checkpoint_dir, name) for name in os.listdir(checkpoint_dir) if name.endswith("_manifest.json")]
-        # Sort by mtime (newest first) with a deterministic tiebreaker so rapid
-        # saves within the same timestamp tick still keep the truly-latest file.
-        manifests.sort(key=lambda item: (os.path.getmtime(item), os.path.basename(item)), reverse=True)
+        with os.scandir(checkpoint_dir) as entries:
+            candidates = [entry for entry in entries if entry.name.endswith("_manifest.json")]
+        if len(candidates) <= self.max_manifests:
+            return []
+
         protected = os.path.abspath(protected_path) if protected_path else None
-        # Cap total kept at max_manifests while guaranteeing the protected file
-        # is retained. If protected isn't already in the newest N, keep N-1 of
-        # the newest plus the protected one (never N+1).
-        protected_in_top = protected is not None and protected in {
-            os.path.abspath(m) for m in manifests[: self.max_manifests]
-        }
-        keep_n = self.max_manifests if protected_in_top else self.max_manifests - 1
-        keep = {os.path.abspath(m) for m in manifests[:keep_n]}
-        if protected is not None:
-            keep.add(protected)
+        ranked = []
+        for entry in candidates:
+            try:
+                modified = entry.stat().st_mtime_ns
+            except FileNotFoundError:
+                continue  # Another worker already pruned this manifest.
+            ranked.append((os.path.abspath(entry.path) == protected, modified, entry.path))
+        ranked.sort(reverse=True)
         removed = []
-        for path in manifests:
-            if os.path.abspath(path) in {os.path.abspath(item) for item in keep}: continue
-            try: os.remove(path); removed.append(path)
-            except OSError: continue
+        for _, _, path in ranked[self.max_manifests:]:
+            try:
+                os.remove(path)
+            except FileNotFoundError:
+                continue
+            except OSError as error:
+                logger.warning("Could not prune checkpoint %s: %s", path, error)
+                continue
+            removed.append(path)
         return removed
 
     def load_checkpoint(self, task_id: str) -> Optional[TaskManifest]:
         path = self.get_manifest_path(task_id)
-        if os.path.exists(path):
-            try:
-                return TaskManifest.load(path)
-            except Exception:
-                return None
-        return None
+        try:
+            return TaskManifest.load(path)
+        except FileNotFoundError:
+            return None
+        except Exception as error:
+            logger.warning("Could not load checkpoint %s (%s)", path, type(error).__name__)
+            return None
 
     def checkpoint_unit(self, manifest: TaskManifest, unit_name: str, completed: bool = True):
         if completed:

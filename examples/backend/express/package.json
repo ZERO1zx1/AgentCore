@@ -15,9 +15,12 @@
     "sqlite3": "^6.0.1"
   },
   "engines": {
-    "node": ">=20.17"
+    "node": ">=22.9.0"
   },
   "allowScripts": {
     "sqlite3@6.0.1": true
+  },
+  "overrides": {
+    "tar": "^8.1.0"
   }
 }

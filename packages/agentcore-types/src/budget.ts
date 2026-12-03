@@ -92,6 +92,7 @@ export const BudgetUsageSummarySchema = z.object({
   totalActual: z.string().optional(),
   byProvider: z
     .record(
+      z.string(),
       z.object({
         estimated: z.string(),
         charged: z.string(),
@@ -102,6 +103,7 @@ export const BudgetUsageSummarySchema = z.object({
     .default({}),
   byWorkUnit: z
     .record(
+      z.string(),
       z.object({
         estimated: z.string(),
         charged: z.string(),

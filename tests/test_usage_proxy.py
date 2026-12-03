@@ -7,6 +7,7 @@ Covers:
 - Overdraft protection: atomic charge, never negative, 402 on insufficient,
   no charged record written on rejection, concurrency-safe.
 """
+from contextlib import closing
 import os
 import sqlite3
 import threading
@@ -38,7 +39,8 @@ def make_client(tmp_path, monkeypatch):
             )
             conn.commit()
             conn.close()
-            proxy.migrate_db(sqlite3.connect(str(db), isolation_level=None))
+            with closing(sqlite3.connect(str(db), isolation_level=None)) as migration_connection:
+                proxy.migrate_db(migration_connection)
 
         conn = sqlite3.connect(str(db), isolation_level=None)
         conn.execute(
@@ -199,7 +201,8 @@ def test_migration_adds_columns_idempotent_preserves_rows(make_client, tmp_path,
     conn.commit()
     conn.close()
 
-    proxy.migrate_db(sqlite3.connect(str(db), isolation_level=None))
+    with closing(sqlite3.connect(str(db), isolation_level=None)) as migration_connection:
+        proxy.migrate_db(migration_connection)
     c2 = sqlite3.connect(str(db), isolation_level=None)
     cols = {r[1] for r in c2.execute("PRAGMA table_info(usage_records)").fetchall()}
     for col in ("actual_cost", "cost_source", "token_source", "is_estimated"):

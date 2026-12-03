@@ -3,6 +3,7 @@ Tracks task progress, units of work, inputs, outputs, validation status, and res
 """
 import os
 import json
+import tempfile
 from datetime import datetime, timezone
 from typing import Dict, Any, List, Optional
 from decimal import Decimal
@@ -103,11 +104,16 @@ class TaskManifest:
         }
 
     def save(self, filepath: str):
-        os.makedirs(os.path.dirname(os.path.abspath(filepath)), exist_ok=True)
-        with open(filepath, "w", encoding="utf-8") as f:
-            # Decimal values may appear in usage history and nested context;
-            # serialize them as exact strings instead of lossy floats.
-            json.dump(self.to_dict(), f, indent=2, ensure_ascii=False, default=str)
+        directory = os.path.dirname(os.path.abspath(filepath))
+        os.makedirs(directory, exist_ok=True)
+        temporary = tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=directory, delete=False)
+        try:
+            with temporary:
+                json.dump(self.to_dict(), temporary, indent=2, ensure_ascii=False, default=str)
+            os.replace(temporary.name, filepath)
+        finally:
+            if os.path.exists(temporary.name):
+                os.unlink(temporary.name)
 
     @classmethod
     def load(cls, filepath: str) -> "TaskManifest":

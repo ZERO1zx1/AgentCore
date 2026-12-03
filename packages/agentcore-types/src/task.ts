@@ -12,7 +12,7 @@ export const TaskInputSchema = z.object({
   files: z.array(z.string()).default([]),
   repository: z.string().optional(),
   resumeTaskId: z.string().optional(),
-  metadata: z.record(z.unknown()).optional(),
+  metadata: z.record(z.string(), z.unknown()).optional(),
   requestedSkill: z.string().optional(),
   outputType: z.string().default('text')
 })
@@ -69,7 +69,7 @@ export const WorkUnitSchema = z.object({
   sourceRefs: z.array(z.string()).default([]),
   contextRefs: z.array(z.string()).default([]),
   outputRefs: z.array(z.string()).default([]),
-  metadata: z.record(z.unknown()).default({})
+  metadata: z.record(z.string(), z.unknown()).default({})
 })
 
 export type WorkUnit = z.infer<typeof WorkUnitSchema>
@@ -97,7 +97,7 @@ export const TaskManifestSchema = z.object({
   }),
   budget: BudgetInfoSchema,
   outputs: z.array(z.string()).default([]),
-  validation: z.record(z.unknown()).default({}),
+  validation: z.record(z.string(), z.unknown()).default({}),
   modelHistory: z.array(z.unknown()).default([]),
   completedWork: z.array(z.string()).default([]),
   pendingWork: z.array(z.string()).default([]),
@@ -107,7 +107,7 @@ export const TaskManifestSchema = z.object({
   nextActions: z.array(z.string()).default([]),
   taskContext: z.unknown().optional(),
   workUnits: z.array(WorkUnitSchema).default([]),
-  orchestration: z.record(z.unknown()).default({})
+  orchestration: z.record(z.string(), z.unknown()).default({})
 })
 
 export type TaskManifest = z.infer<typeof TaskManifestSchema>
@@ -121,16 +121,16 @@ export const TaskContextSchema = z.object({
   executionMode: z.string(),
   requestedOutputType: z.string(),
   inputSources: z.array(z.string()).default([]),
-  sourceTypes: z.record(z.string()).default({}),
-  sourceFingerprints: z.record(z.string()).default({}),
+  sourceTypes: z.record(z.string(), z.string()).default({}),
+  sourceFingerprints: z.record(z.string(), z.string()).default({}),
   repositoryContext: z.unknown().optional(),
-  documentContext: z.record(z.unknown()).default({}),
-  structuredContext: z.record(z.unknown()).default({}),
-  assetContext: z.record(z.unknown()).default({}),
+  documentContext: z.record(z.string(), z.unknown()).default({}),
+  structuredContext: z.record(z.string(), z.unknown()).default({}),
+  assetContext: z.record(z.string(), z.unknown()).default({}),
   relevantFiles: z.array(z.string()).default([]),
-  persistedContextPaths: z.record(z.string()).default({}),
-  metadata: z.record(z.unknown()).default({}),
-  orchestration: z.record(z.unknown()).default({}),
+  persistedContextPaths: z.record(z.string(), z.string()).default({}),
+  metadata: z.record(z.string(), z.unknown()).default({}),
+  orchestration: z.record(z.string(), z.unknown()).default({}),
   memoryHits: z.array(z.unknown()).default([])
 })
 
@@ -153,7 +153,7 @@ export const ExecutionResultSchema = z.object({
   modelId: z.string().optional(),
   providerRequestId: z.string().optional(),
   error: z.string().optional(),
-  metadata: z.record(z.unknown()).default({})
+  metadata: z.record(z.string(), z.unknown()).default({})
 })
 
 export type ExecutionResult = z.infer<typeof ExecutionResultSchema>
