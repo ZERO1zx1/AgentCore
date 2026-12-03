@@ -14,17 +14,15 @@
   },
   "scripts": {
     "build": "tsc",
-    "test": "vitest run --passWithNoTests",
+    "test": "node --test test/*.test.cjs",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src --ext .ts"
   },
   "devDependencies": {
     "typescript": "^5.5.0",
-    "vitest": "^2.0.0",
-    "zod": "^3.23.0",
     "@types/node": "^22.0.0"
   },
   "dependencies": {
-    "zod": "^3.23.0"
+    "zod": "^4.6.7"
   }
 }

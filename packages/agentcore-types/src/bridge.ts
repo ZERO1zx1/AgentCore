@@ -27,7 +27,7 @@ export const BridgeConfigSchema = z.object({
   pythonExecutable: z.string().default('python'),
   engineModule: z.string().default('-m src.core.engine'),
   workingDirectory: z.string().default('.'),
-  env: z.record(z.string()).optional(),
+  env: z.record(z.string(), z.string()).optional(),
   timeoutMs: z.number().int().positive().default(120000),
   maxBuffer: z
     .number()

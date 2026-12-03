@@ -5,7 +5,7 @@
 ### Prerequisites
 
 - Python 3.13.15
-- Node.js 20.17+
+- Node.js 20.17+ for the workspaces and 22.9+ for the Express example (CI uses Node 24)
 - npm 10.8+
 
 ### Installation

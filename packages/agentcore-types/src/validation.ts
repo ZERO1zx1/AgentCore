@@ -98,7 +98,7 @@ function jsonSchemaToZod (schema: unknown): z.ZodSchema {
     case 'object':
       const properties = s['properties'] as Record<string, unknown> | undefined
       const required = (s['required'] as string[]) || []
-      if (!properties) return z.record(z.unknown())
+      if (!properties) return z.record(z.string(), z.unknown())
       const shape: Record<string, z.ZodSchema> = {}
       for (const [key, value] of Object.entries(properties)) {
         shape[key] = jsonSchemaToZod(value as Record<string, unknown>)

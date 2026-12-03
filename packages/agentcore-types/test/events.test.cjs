@@ -1,12 +1,13 @@
-import { describe, expect, it } from 'vitest'
-import { AgentEventSchema } from '../dist/events.js'
+const { describe, it } = require('node:test')
+const assert = require('node:assert/strict')
+const { AgentEventSchema } = require('../dist/events.js')
 
 const base = { taskId: 'task-1', timestamp: '2026-10-08T00:00:00.000Z' }
 
 describe('AgentEventSchema', () => {
   it('accepts approval granted and denied events', () => {
     for (const decision of ['granted', 'denied']) {
-      expect(AgentEventSchema.safeParse({
+      assert.ok(AgentEventSchema.safeParse({
         ...base,
         type: `approval.${decision}`,
         data: {
@@ -14,13 +15,13 @@ describe('AgentEventSchema', () => {
           toolName: 'read_file',
           decision
         }
-      }).success).toBe(true)
+      }).success)
     }
   })
 
   it('accepts task terminal events', () => {
     for (const type of ['task.completed', 'task.partially_completed', 'task.failed', 'task.cancelled']) {
-      expect(AgentEventSchema.safeParse({
+      assert.ok(AgentEventSchema.safeParse({
         ...base,
         type,
         data: {
@@ -30,7 +31,7 @@ describe('AgentEventSchema', () => {
           budgetUsed: '0',
           budgetRemaining: '1'
         }
-      }).success).toBe(true)
+      }).success)
     }
   })
 })

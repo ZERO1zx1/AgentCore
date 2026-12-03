@@ -31,7 +31,7 @@ export const McpServerConfigSchema = z.object({
           maxBuffer: z.number().int().positive().default(10 * 1024 * 1024),
           heartbeatIntervalMs: z.number().int().positive().default(30000),
         })
-        .default({}),
+        .prefault({}),
       approval: z
         .object({
           defaultTimeoutSeconds: z.number().int().positive().default(300),
@@ -41,7 +41,7 @@ export const McpServerConfigSchema = z.object({
             .array(z.enum(['read', 'write', 'external', 'dangerous']))
             .default(['write', 'external', 'dangerous']),
         })
-        .default({}),
+        .prefault({}),
       security: z
         .object({
           allowedPaths: z.array(z.string()).default(['.']),
@@ -60,9 +60,9 @@ export const McpServerConfigSchema = z.object({
           promptInjectionDetection: z.boolean().default(true),
           untrustedOutputMarking: z.boolean().default(true),
         })
-        .default({}),
+        .prefault({}),
     })
-    .default({}),
+    .prefault({}),
   serverName: z.string().default('agentcore'),
   serverVersion: z.string().default('0.1.0'),
 })

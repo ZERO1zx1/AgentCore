@@ -74,7 +74,7 @@ export const AssistantConfigSchema = z.object({
       criticalAtPercentage: z.number().default(0.25),
       emergencyAtPercentage: z.number().default(0.1)
     })
-    .default({}),
+    .prefault({}),
 
   // Context limits
   maxContextChars: z.number().int().positive().default(50000),
@@ -87,7 +87,7 @@ export const AssistantConfigSchema = z.object({
       pythonExecutable: z.string().default('python'),
       engineModule: z.string().default('-m src.core.engine'),
       workingDirectory: z.string().default('.'),
-      env: z.record(z.string()).optional(),
+      env: z.record(z.string(), z.string()).optional(),
       timeoutMs: z.number().int().positive().default(120000),
       maxBuffer: z
         .number()
@@ -96,7 +96,7 @@ export const AssistantConfigSchema = z.object({
         .default(10 * 1024 * 1024),
       heartbeatIntervalMs: z.number().int().positive().default(30000)
     })
-    .default({}),
+    .prefault({}),
 
   // Approval settings
   approval: z
@@ -108,7 +108,7 @@ export const AssistantConfigSchema = z.object({
         .array(z.enum(['read', 'write', 'external', 'dangerous']))
         .default(['write', 'external', 'dangerous'])
     })
-    .default({}),
+    .prefault({}),
 
   // Security settings
   security: z
@@ -125,7 +125,7 @@ export const AssistantConfigSchema = z.object({
       promptInjectionDetection: z.boolean().default(true),
       untrustedOutputMarking: z.boolean().default(true)
     })
-    .default({}),
+    .prefault({}),
 
   // Session settings
   session: z
@@ -134,7 +134,7 @@ export const AssistantConfigSchema = z.object({
       maxSessions: z.number().int().positive().default(100),
       sessionTimeoutMs: z.number().int().positive().default(86400000) // 24 hours
     })
-    .default({}),
+    .prefault({}),
 
   // Logging
   logging: z
@@ -143,7 +143,7 @@ export const AssistantConfigSchema = z.object({
       auditLog: z.boolean().default(true),
       eventLog: z.boolean().default(true)
     })
-    .default({})
+    .prefault({})
 })
 
 export type AssistantConfig = z.infer<typeof AssistantConfigSchema>
