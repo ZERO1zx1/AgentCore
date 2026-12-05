@@ -36,8 +36,25 @@ class Finding:
     boundary_note: str = ""
 
 
-_SKIP_DIRS = {".git", ".venv", "venv", "__pycache__", "node_modules", ".agentcore", ".pytest_cache", ".test-temp", ".agent-memory", "dist", "build"}
+_SKIP_DIRS = {
+    ".git", ".venv", "venv", "__pycache__", "node_modules", ".agentcore",
+    ".pytest_cache", ".test-temp", ".test-tmp", ".test_private_artifacts",
+    ".agent-memory", ".agentcore-test-venv", ".agentcore-test-venv314",
+    ".agents", ".claude", ".cursor", ".gemini", ".githooks", ".opencode",
+    ".windsurf", "dist", "build", "output", "runtime artifacts", "tmp",
+    "secrets", "API keys", "temporary test PDFs",
+}
 _SECRET_RE = re.compile(r"(?i)(api[_-]?key|password|secret|access[_-]?token)\s*[:=]\s*['\"][^'\"]+['\"]")
+_TODO_RE = re.compile(r"\b(?:TODO|FIXME)(?![A-Za-z0-9_])(?:\([^)]*\))?(?:\s*[:\-]|\s+\S)")
+
+
+def _is_task_marker(line: str, suffix: str) -> bool:
+    """Match explicit work markers in comments, not prose or detector code."""
+    stripped = line.lstrip()
+    if suffix == ".md":
+        return bool(re.match(r"<!--\s*" + _TODO_RE.pattern, stripped, re.IGNORECASE))
+    comment = re.match(r"(?:#|//|/\*|\*|--)\s*(.*)", stripped)
+    return bool(comment and _TODO_RE.search(comment.group(1)))
 
 
 def _files(root: Path, mode: str) -> Iterable[Path]:
@@ -94,7 +111,7 @@ def scan(root: str | Path = ".", mode: str = "strict") -> list[Finding]:
                     f"python -m compileall {rel}",
                     "No broad catch at this boundary", line.strip(),
                 ))
-            if "TODO" in line or "FIXME" in line:
+            if _is_task_marker(line, path.suffix.lower()):
                 findings.append(Finding(
                     "Unresolved implementation marker", f"{rel}:{number}", "LOW", "STATIC-RISK",
                     "The source contains an explicit follow-up marker.", "It may be documentation rather than unfinished behavior.", 0.45,

@@ -7,4 +7,6 @@ pip install fastapi uvicorn httpx
 uvicorn usage_proxy:app --reload --port 8000
 ```
 
-- `usage_proxy.py` — checks balance, forwards to provider, records usage, returns `{ provider_response, usage }`.
+- `usage_proxy.py` — checks balance with `Decimal`, forwards to provider, and
+  records settled usage. Successful provider usage that cannot be charged is
+  saved in `usage_reconciliation` for follow-up.

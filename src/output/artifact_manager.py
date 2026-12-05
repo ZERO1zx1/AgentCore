@@ -6,6 +6,7 @@ import os
 import re
 import json
 import subprocess
+from pathlib import Path
 from typing import Dict, Any, List, Optional
 
 
@@ -69,20 +70,36 @@ class ArtifactManager:
         return os.path.join(self.task_dir(task_id), "checkpoints")
 
     def _ensure_dir(self, path: str) -> str:
-        # Prevent path traversal: ensure the resolved path stays under base_dir
-        resolved = os.path.abspath(path)
-        base = os.path.abspath(self.base_dir)
-        if not resolved.startswith(base + os.sep) and resolved != base:
-            raise ValueError(f"Refusing to write outside artifact base dir: {resolved}")
-        os.makedirs(resolved, exist_ok=True)
+        # Resolve existing symlinks before creating anything. A lexical prefix
+        # check alone is insufficient because a task/category directory can be
+        # a symlink to a location outside the artifact root.
+        base = Path(self.base_dir).resolve(strict=False)
+        candidate = Path(path).resolve(strict=False)
+        self._assert_contained(base, candidate)
+        candidate.mkdir(parents=True, exist_ok=True)
+        # Re-check after mkdir so a pre-existing symlink or concurrent path
+        # replacement cannot silently redirect subsequent writes.
+        resolved = candidate.resolve(strict=True)
+        self._assert_contained(base, resolved)
         if self.private_artifacts:
-            self._apply_private_acl(resolved)
-        return resolved
+            self._apply_private_acl(str(resolved))
+        return str(resolved)
+
+    @staticmethod
+    def _assert_contained(base: Path, candidate: Path) -> None:
+        try:
+            contained = os.path.commonpath((str(base), str(candidate))) == str(base)
+        except ValueError:
+            contained = False
+        if not contained:
+            raise ValueError(f"Refusing to write outside artifact base dir: {candidate}")
 
     def _resolve_under_task(self, task_id: str, category: str, filename: str) -> str:
         safe_name = sanitize_filename(filename)
         dir_path = self._ensure_dir(os.path.join(self.task_dir(task_id), category))
-        return os.path.join(dir_path, safe_name)
+        target = Path(dir_path, safe_name).resolve(strict=False)
+        self._assert_contained(Path(self.base_dir).resolve(strict=False), target)
+        return str(target)
 
     def write_text(self, task_id: str, filename: str, content: str) -> str:
         path = self._resolve_under_task(task_id, "artifacts", filename)

@@ -19,8 +19,10 @@ Safety:
   can never go negative and concurrent requests cannot double-spend.
 
 Decision on rejected (over-budget) provider calls: they are NOT written to
-usage_records and no balance is deducted. The 402 response is the audit signal;
-persisting a non-charged row would risk being misread as a completed charge.
+usage_records and no balance is deducted. If the provider has already succeeded
+but the local balance cannot settle its final charge, the usage is recorded in
+usage_reconciliation with status `pending`; the 402 response includes its
+request ID and amount due.
 """
 
 import os
@@ -95,6 +97,24 @@ def init_db():
         is_estimated INTEGER
     )
     ''')
+    cur.execute('''
+    CREATE TABLE IF NOT EXISTS usage_reconciliation (
+        id TEXT PRIMARY KEY,
+        project_id TEXT NOT NULL,
+        ts TEXT NOT NULL DEFAULT (datetime('now')),
+        provider TEXT,
+        model TEXT,
+        prompt_tokens INTEGER,
+        completion_tokens INTEGER,
+        estimated_cost TEXT,
+        actual_cost TEXT,
+        cost_source TEXT,
+        token_source TEXT,
+        provider_request_id TEXT,
+        amount_due TEXT NOT NULL,
+        status TEXT NOT NULL DEFAULT 'pending'
+    )
+    ''')
     conn.commit()
     migrate_db(conn)
     conn.close()
@@ -153,6 +173,38 @@ def apply_charge(conn, project_id, charged_cost, params):
         cur.execute("UPDATE projects SET credit_balance=? WHERE id=?", (str(new_balance), project_id))
         conn.commit()
         return True, str(new_balance)
+    except Exception:
+        conn.rollback()
+        raise
+
+
+def record_reconciliation(conn, amount_due, params):
+    """Persist successful provider usage that local credit could not settle."""
+    cur = conn.cursor()
+    (record_id, project_id, provider, model, prompt_tokens, completion_tokens,
+     estimated_cost, actual_cost, cost_source, token_source,
+     provider_request_id, _is_estimated) = params
+    try:
+        cur.execute("BEGIN IMMEDIATE")
+        existing = cur.execute(
+            "SELECT id, amount_due, status FROM usage_reconciliation WHERE id=?",
+            (record_id,),
+        ).fetchone()
+        if existing:
+            conn.commit()
+            return {"id": existing[0], "amount_due": existing[1], "status": existing[2]}
+        cur.execute(
+            "INSERT INTO usage_reconciliation "
+            "(id, project_id, provider, model, prompt_tokens, completion_tokens, "
+            "estimated_cost, actual_cost, cost_source, token_source, "
+            "provider_request_id, amount_due, status) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'pending')",
+            (record_id, project_id, provider, model, prompt_tokens, completion_tokens,
+             str(estimated_cost), actual_cost, cost_source, token_source,
+             provider_request_id, str(Decimal(str(amount_due)))),
+        )
+        conn.commit()
+        return {"id": record_id, "amount_due": str(Decimal(str(amount_due))), "status": "pending"}
     except Exception:
         conn.rollback()
         raise
@@ -235,9 +287,19 @@ async def proxy(req: Req):
     ok, result = apply_charge(conn, req.project_id, charged, params)
     conn.close()
     if not ok:
+        reconciliation_conn = _connect()
+        try:
+            reconciliation = record_reconciliation(reconciliation_conn, charged, params)
+        finally:
+            reconciliation_conn.close()
         raise HTTPException(
             status_code=402,
-            detail='insufficient credit for provider-confirmed cost',
+            detail={
+                'error': 'provider usage succeeded but could not be settled from the project balance',
+                'request_id': reconciliation['id'],
+                'settlement_status': 'reconciliation_required',
+                'amount_due': reconciliation['amount_due'],
+            },
         )
 
     new_balance = result

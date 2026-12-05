@@ -95,12 +95,15 @@ class BudgetManager:
     def to_dict(self) -> Dict[str, Any]:
         state = self.evaluate_state()
         return {
-            "initial": float(self.initial_budget),
-            "used": float(self.used_budget),
-            "remaining": float(self.remaining_budget),
-            "reserved": float(self.reserved_budget),
-            "usable": float(self.usable_budget),
+            # Keep monetary values as decimal strings in checkpoints. JSON
+            # numbers are IEEE-754 floats in common consumers and can lose
+            # precision before a resumed budget is evaluated.
+            "initial": str(self.initial_budget),
+            "used": str(self.used_budget),
+            "remaining": str(self.remaining_budget),
+            "reserved": str(self.reserved_budget),
+            "usable": str(self.usable_budget),
             "unit": self.budget_unit,
-            "reserve_ratio": float(self.reserve_ratio),
+            "reserve_ratio": str(self.reserve_ratio),
             "state": state.value,
         }
