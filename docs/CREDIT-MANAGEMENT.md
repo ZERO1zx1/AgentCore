@@ -11,7 +11,8 @@ Route authenticated provider requests through a server-side proxy, record provid
 | Table | Minimum purpose |
 | --- | --- |
 | `projects` | Project identity and current credit balance. |
-| `usage_records` | Project, provider request ID, model, token counts, estimated/actual cost, timestamp. |
+| `usage_records` | Project, provider request ID, model, token counts, estimated/actual cost, timestamp for settled usage. |
+| `usage_reconciliation` | Provider-success usage that could not be charged to local credit; stores the amount due and `pending` status for follow-up. |
 | `policies` | Versioned threshold and authorization rules. |
 
 Use the example schema in `examples/db/schema.sql` as a starting point, not a production migration. Add tenant isolation, idempotency, foreign keys, indexes, retention, and audit requirements for the target system.

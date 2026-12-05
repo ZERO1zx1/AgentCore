@@ -358,7 +358,7 @@ class TestCostAccounting(unittest.TestCase):
         self.assertIn("cost_source", usage_record)
 
         # actual_cost stored separately
-        self.assertEqual(usage_record["actual_cost"], 0.42)
+        self.assertEqual(usage_record["actual_cost"], "0.42")
         self.assertEqual(usage_record["cost_source"], "provider")
 
         # Budget charged with actual cost

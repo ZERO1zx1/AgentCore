@@ -1,0 +1,5087 @@
+{
+  "schema": "1.0",
+  "checked_at": "2026-12-05T11:41:09.668028+00:00",
+  "root": "/home/light/Projects/project/AgentCore",
+  "status": "PARTIAL",
+  "approval_required": false,
+  "dependencies": [
+    {
+      "name": "@isaacs/fs-minipass",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "abbrev",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "accepts",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.8",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "array-flatten",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "base64-js",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.5.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "bindings",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.5.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "bl",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.1.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "body-parser",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.20.8",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "buffer",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.7.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "bytes",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.1.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "call-bind-apply-helpers",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "call-bound",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.4",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "chownr",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "content-disposition",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.5.4",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "content-type",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.5",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "cookie",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.7.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "cookie-signature",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.7",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "debug",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.6.9",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "decompress-response",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "deep-extend",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.6.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "depd",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "destroy",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "detect-libc",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "dunder-proto",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ee-first",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "encodeurl",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "end-of-stream",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.4.5",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "env-paths",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.2.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "es-define-property",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "es-errors",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "es-object-atoms",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "escape-html",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "etag",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.8.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "expand-template",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "exponential-backoff",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.1.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "express",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.22.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "fdir",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.5.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "file-uri-to-path",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "finalhandler",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "forwarded",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.2.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "fresh",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.5.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "fs-constants",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "function-bind",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "get-intrinsic",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "get-proto",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "github-from-package",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "gopd",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "graceful-fs",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.2.11",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "has-symbols",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "hasown",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.4",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "http-errors",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "iconv-lite",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.4.24",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ieee754",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "inherits",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.4",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ini",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.8",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ipaddr.js",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.9.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "isexe",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "math-intrinsics",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "media-typer",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.3.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "merge-descriptors",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "methods",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "mime",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.6.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "mime-db",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.52.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "mime-types",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.35",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "mimic-response",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.1.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "minimist",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.8",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "minipass",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "7.1.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "minizlib",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.1.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "mkdirp-classic",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.5.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ms",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "napi-build-utils",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "negotiator",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.6.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "node-abi",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.95.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "node-addon-api",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "8.9.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "node-fetch",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.7.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "node-gyp",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "12.4.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "nopt",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "9.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "object-inspect",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.13.4",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "on-finished",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.4.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "once",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.4.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "parseurl",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "path-to-regexp",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.1.13",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "picomatch",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.0.7",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "prebuild-install",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "7.1.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "proc-log",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.1.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "proxy-addr",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.8",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "pump",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.4",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "qs",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.16.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "range-parser",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "raw-body",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.5.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "rc",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.8",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "readable-stream",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.6.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "safe-buffer",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.2.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "safer-buffer",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "semver",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "7.8.5",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "send",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.19.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ms",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "serve-static",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.16.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "setprototypeof",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "side-channel",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "side-channel-list",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "side-channel-map",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "side-channel-weakmap",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "simple-concat",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "simple-get",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "sqlite",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.1.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "sqlite3",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "statuses",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "string_decoder",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "strip-json-comments",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tar",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "7.5.22",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tar-fs",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.5",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "chownr",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.4",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tar-stream",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.2.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tinyglobby",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.2.17",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "toidentifier",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tr46",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.0.3",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tunnel-agent",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.6.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "type-is",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.6.18",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "undici",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.29.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "unpipe",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "util-deprecate",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "utils-merge",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "vary",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "webidl-conversions",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "whatwg-url",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "which",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.0.1",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "wrappy",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.2",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "yallist",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.0.0",
+      "location": "examples/backend/express/package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "express",
+      "ecosystem": "npm",
+      "declared": "^4.22.0",
+      "version": null,
+      "location": "examples/backend/express/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "node-fetch",
+      "ecosystem": "npm",
+      "declared": "^2.7.0",
+      "version": null,
+      "location": "examples/backend/express/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "sqlite",
+      "ecosystem": "npm",
+      "declared": "^5.1.1",
+      "version": null,
+      "location": "examples/backend/express/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "sqlite3",
+      "ecosystem": "npm",
+      "declared": "^6.0.1",
+      "version": null,
+      "location": "examples/backend/express/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@agentcore/assistant",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": null,
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@agentcore/mcp",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": null,
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@agentcore/types",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": null,
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/aix-ppc64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/android-arm",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/android-arm64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/android-x64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/darwin-arm64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/darwin-x64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/freebsd-arm64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/freebsd-x64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/linux-arm",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/linux-arm64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/linux-ia32",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/linux-loong64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/linux-mips64el",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/linux-ppc64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/linux-riscv64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/linux-s390x",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/linux-x64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/netbsd-arm64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/netbsd-x64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/openbsd-arm64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/openbsd-x64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/openharmony-arm64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/sunos-x64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/win32-arm64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/win32-ia32",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@esbuild/win32-x64",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@hono/node-server",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.6.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.32.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@types/estree",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "22.20.5",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@types/uuid",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "10.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@vitest/expect",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@vitest/mocker",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@vitest/pretty-format",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@vitest/runner",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@vitest/snapshot",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@vitest/spy",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@vitest/utils",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "accepts",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ajv",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "8.20.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ajv-formats",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "assertion-error",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "body-parser",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.3.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "content-type",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "bytes",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.1.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "cac",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.7.14",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "call-bind-apply-helpers",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "call-bound",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.4",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "chai",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.3.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "check-error",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "content-disposition",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "content-type",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.5",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "cookie",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.7.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "cookie-signature",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "cors",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.8.6",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "cross-spawn",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "7.0.6",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "debug",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.4.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "deep-eql",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "depd",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "dunder-proto",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ee-first",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "encodeurl",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "es-define-property",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "es-errors",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "es-module-lexer",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.7.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "es-object-atoms",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "esbuild",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.28.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "escape-html",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "estree-walker",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "etag",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.8.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "eventemitter3",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.0.4",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "eventsource",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.7",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "eventsource-parser",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.1.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "expect-type",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.4.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "express",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.2.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "express-rate-limit",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "8.7.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "fast-deep-equal",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.1.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "fast-uri",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.1.8",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "finalhandler",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "forwarded",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.2.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "fresh",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "fsevents",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.3.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "function-bind",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "get-intrinsic",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "get-proto",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "gopd",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "has-symbols",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "hasown",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.4",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "hono",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.13.13",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "http-errors",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "iconv-lite",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.7.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "inherits",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.4",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ip-address",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "10.7.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ipaddr.js",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.9.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "is-promise",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "isexe",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "jose",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.2.12",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "json-schema-traverse",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "json-schema-typed",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "8.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "loupe",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.2.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "magic-string",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.30.21",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "math-intrinsics",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "media-typer",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "merge-descriptors",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "mime-db",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.54.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "mime-types",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "ms",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "negotiator",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "content-type",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "object-assign",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.1.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "object-inspect",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.13.4",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "on-finished",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.4.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "once",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.4.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "parseurl",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "path-key",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.1.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "path-to-regexp",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "8.4.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "pathe",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "pathval",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "pkce-challenge",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "proxy-addr",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.8",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "qs",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.16.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "range-parser",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.3.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "raw-body",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "require-from-string",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "router",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.2.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "safer-buffer",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "send",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "serve-static",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.2.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "setprototypeof",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "shebang-command",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "shebang-regex",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "side-channel",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "side-channel-list",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "side-channel-map",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "side-channel-weakmap",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "siginfo",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "stackback",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "statuses",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "std-env",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.10.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tinybench",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.9.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tinyexec",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "0.3.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tinypool",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tinyrainbow",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.2.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tinyspy",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "toidentifier",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.1",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tsx",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "4.23.15",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "type-is",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "content-type",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "5.9.3",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "undici-types",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "6.21.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "unpipe",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "uuid",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "10.0.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "vary",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.1.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "vite",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": null,
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "vite-node",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.1.9",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "which",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "why-is-node-running",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "2.3.0",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "wrappy",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "1.0.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "zod",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.25.76",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "zod-to-json-schema",
+      "ecosystem": "npm",
+      "declared": "lockfile",
+      "version": "3.25.2",
+      "location": "package-lock.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "declared": "^5.5.0",
+      "version": null,
+      "location": "package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "tsx",
+      "ecosystem": "npm",
+      "declared": "^4.16.0",
+      "version": null,
+      "location": "package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@agentcore/types",
+      "ecosystem": "npm",
+      "declared": "file:../agentcore-types",
+      "version": null,
+      "location": "packages/agentcore-assistant/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "zod",
+      "ecosystem": "npm",
+      "declared": "^3.23.0",
+      "version": null,
+      "location": "packages/agentcore-assistant/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "uuid",
+      "ecosystem": "npm",
+      "declared": "^10.0.0",
+      "version": null,
+      "location": "packages/agentcore-assistant/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "eventemitter3",
+      "ecosystem": "npm",
+      "declared": "^5.0.0",
+      "version": null,
+      "location": "packages/agentcore-assistant/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "declared": "^5.5.0",
+      "version": null,
+      "location": "packages/agentcore-assistant/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "declared": "^2.0.0",
+      "version": null,
+      "location": "packages/agentcore-assistant/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "declared": "^22.0.0",
+      "version": null,
+      "location": "packages/agentcore-assistant/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@types/uuid",
+      "ecosystem": "npm",
+      "declared": "^10.0.0",
+      "version": null,
+      "location": "packages/agentcore-assistant/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@agentcore/types",
+      "ecosystem": "npm",
+      "declared": "file:../agentcore-types",
+      "version": null,
+      "location": "packages/agentcore-mcp/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@agentcore/assistant",
+      "ecosystem": "npm",
+      "declared": "file:../agentcore-assistant",
+      "version": null,
+      "location": "packages/agentcore-mcp/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "ecosystem": "npm",
+      "declared": "^1.0.0",
+      "version": null,
+      "location": "packages/agentcore-mcp/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "zod",
+      "ecosystem": "npm",
+      "declared": "^3.23.0",
+      "version": null,
+      "location": "packages/agentcore-mcp/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "uuid",
+      "ecosystem": "npm",
+      "declared": "^10.0.0",
+      "version": null,
+      "location": "packages/agentcore-mcp/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "declared": "^5.5.0",
+      "version": null,
+      "location": "packages/agentcore-mcp/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "declared": "^2.0.0",
+      "version": null,
+      "location": "packages/agentcore-mcp/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "declared": "^22.0.0",
+      "version": null,
+      "location": "packages/agentcore-mcp/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@types/uuid",
+      "ecosystem": "npm",
+      "declared": "^10.0.0",
+      "version": null,
+      "location": "packages/agentcore-mcp/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "zod",
+      "ecosystem": "npm",
+      "declared": "^3.23.0",
+      "version": null,
+      "location": "packages/agentcore-types/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "typescript",
+      "ecosystem": "npm",
+      "declared": "^5.5.0",
+      "version": null,
+      "location": "packages/agentcore-types/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "vitest",
+      "ecosystem": "npm",
+      "declared": "^2.0.0",
+      "version": null,
+      "location": "packages/agentcore-types/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "zod",
+      "ecosystem": "npm",
+      "declared": "^3.23.0",
+      "version": null,
+      "location": "packages/agentcore-types/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "@types/node",
+      "ecosystem": "npm",
+      "declared": "^22.0.0",
+      "version": null,
+      "location": "packages/agentcore-types/package.json",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "reportlab",
+      "ecosystem": "PyPI",
+      "declared": ">=4.0",
+      "version": null,
+      "location": "requirements-dev.txt:2",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "httpx",
+      "ecosystem": "PyPI",
+      "declared": ">=0.27",
+      "version": null,
+      "location": "requirements-dev.txt:3",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "httpcore",
+      "ecosystem": "PyPI",
+      "declared": ">=1.0.9",
+      "version": null,
+      "location": "requirements-dev.txt:4",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "pytest",
+      "ecosystem": "PyPI",
+      "declared": ">=8.0",
+      "version": null,
+      "location": "requirements-dev.txt:5",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "pytest-asyncio",
+      "ecosystem": "PyPI",
+      "declared": ">=0.23",
+      "version": null,
+      "location": "requirements-dev.txt:6",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "fastapi",
+      "ecosystem": "PyPI",
+      "declared": ">=0.110",
+      "version": null,
+      "location": "requirements-dev.txt:7",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "uvicorn",
+      "ecosystem": "PyPI",
+      "declared": ">=0.30",
+      "version": null,
+      "location": "requirements-dev.txt:8",
+      "latest": null,
+      "vulnerability_status": "UNKNOWN"
+    },
+    {
+      "name": "pypdf",
+      "ecosystem": "PyPI",
+      "declared": ">=6.1.3",
+      "version": null,
+      "location": "requirements.txt:1",
+      "latest": "7.2.0",
+      "vulnerability_status": "UNKNOWN",
+      "requires_python": ">=3.10",
+      "license": null,
+      "project_urls": {
+        "Bug Reports": "https://github.com/py-pdf/pypdf/issues",
+        "Changelog": "https://pypdf.readthedocs.io/en/latest/meta/CHANGELOG.html",
+        "Documentation": "https://pypdf.readthedocs.io/en/latest/",
+        "Source": "https://github.com/py-pdf/pypdf"
+      }
+    }
+  ],
+  "architecture": {
+    "modules": {
+      ".test_private_artifacts.full-scan.test_scan_reports_file_line_an0.sample": ".test_private_artifacts/full-scan/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts.full-scan2.test_scan_reports_file_line_an0.sample": ".test_private_artifacts/full-scan2/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts.tmp-commit.focused.test_scan_reports_file_line_an0.sample": ".test_private_artifacts/tmp-commit/focused/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts.tmp-push.core.test_scan_reports_file_line_an0.sample": ".test_private_artifacts/tmp-push/core/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts.tmp-push2.core.test_scan_reports_file_line_an0.sample": ".test_private_artifacts/tmp-push2/core/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts.tmp-x.core.test_scan_reports_file_line_an0.sample": ".test_private_artifacts/tmp-x/core/test_scan_reports_file_line_an0/sample.py",
+      "examples.backend.fastapi.usage_proxy": "examples/backend/fastapi/usage_proxy.py",
+      "feat.low_cost_skill.examples.backend.alerts": "feat/low_cost_skill/examples/backend/alerts.py",
+      "feat.low_cost_skill.examples.backend.balance_and_policy": "feat/low_cost_skill/examples/backend/balance_and_policy.py",
+      "feat.low_cost_skill.examples.backend.reconciliation_worker": "feat/low_cost_skill/examples/backend/reconciliation_worker.py",
+      "feat.low_cost_skill.skill_low_cost": "feat/low_cost_skill/skill_low_cost.py",
+      "feat.low_cost_skill.tests.test_skill": "feat/low_cost_skill/tests/test_skill.py",
+      "plugin.agents": "plugin/agents.py",
+      "plugin.install": "plugin/install.py",
+      "plugin.scanner": "plugin/scanner.py",
+      "plugin.tests.test_plugin": "plugin/tests/test_plugin.py",
+      "plugin.tests.test_scanner": "plugin/tests/test_scanner.py",
+      "src.adapters": "src/adapters/__init__.py",
+      "src.adapters.provider": "src/adapters/provider.py",
+      "src.adaptive": "src/adaptive/__init__.py",
+      "src.adaptive.evaluation": "src/adaptive/evaluation.py",
+      "src.adaptive.feedback": "src/adaptive/feedback.py",
+      "src.adaptive.injection": "src/adaptive/injection.py",
+      "src.adaptive.redaction": "src/adaptive/redaction.py",
+      "src.adaptive.research": "src/adaptive/research.py",
+      "src.adaptive.retrieval": "src/adaptive/retrieval.py",
+      "src.adaptive.schema": "src/adaptive/schema.py",
+      "src.adaptive.store": "src/adaptive/store.py",
+      "src.budget.estimator": "src/budget/estimator.py",
+      "src.budget.state": "src/budget/state.py",
+      "src.checkpoint.manager": "src/checkpoint/manager.py",
+      "src.checkpoint.manifest": "src/checkpoint/manifest.py",
+      "src.cli": "src/cli/__init__.py",
+      "src.cli.__main__": "src/cli/__main__.py",
+      "src.cli.main": "src/cli/main.py",
+      "src.core.context": "src/core/context.py",
+      "src.core.context_resolver": "src/core/context_resolver.py",
+      "src.core.engine": "src/core/engine.py",
+      "src.core.execution_result": "src/core/execution_result.py",
+      "src.core.executor": "src/core/executor.py",
+      "src.core.modes": "src/core/modes.py",
+      "src.core.notifications": "src/core/notifications.py",
+      "src.core.orchestrator": "src/core/orchestrator.py",
+      "src.core.planner": "src/core/planner.py",
+      "src.core.policy": "src/core/policy.py",
+      "src.core.route_learning": "src/core/route_learning.py",
+      "src.core.runtime_config": "src/core/runtime_config.py",
+      "src.core.task": "src/core/task.py",
+      "src.deep_scan": "src/deep_scan.py",
+      "src.full_scan": "src/full_scan.py",
+      "src.ingestion.assets": "src/ingestion/assets.py",
+      "src.ingestion.pdf": "src/ingestion/pdf.py",
+      "src.ingestion.repository": "src/ingestion/repository.py",
+      "src.ingestion.router": "src/ingestion/router.py",
+      "src.ingestion.structured": "src/ingestion/structured.py",
+      "src.ingestion.text": "src/ingestion/text.py",
+      "src.mcp": "src/mcp/__init__.py",
+      "src.mcp.__main__": "src/mcp/__main__.py",
+      "src.mcp.server": "src/mcp/server.py",
+      "src.memory": "src/memory/__init__.py",
+      "src.memory.governance": "src/memory/governance.py",
+      "src.memory.knowledge_pack": "src/memory/knowledge_pack.py",
+      "src.memory.lifecycle": "src/memory/lifecycle.py",
+      "src.memory.metrics": "src/memory/metrics.py",
+      "src.memory.retrieval": "src/memory/retrieval.py",
+      "src.memory.review": "src/memory/review.py",
+      "src.memory.safety": "src/memory/safety.py",
+      "src.memory.store": "src/memory/store.py",
+      "src.models.registry": "src/models/registry.py",
+      "src.models.router": "src/models/router.py",
+      "src.observability": "src/observability/__init__.py",
+      "src.observability.manifest_view": "src/observability/manifest_view.py",
+      "src.output.artifact_manager": "src/output/artifact_manager.py",
+      "src.output.manager": "src/output/manager.py",
+      "tests.test_adaptive_memory": "tests/test_adaptive_memory.py",
+      "tests.test_advanced_memory": "tests/test_advanced_memory.py",
+      "tests.test_checkpoint_retention": "tests/test_checkpoint_retention.py",
+      "tests.test_cli": "tests/test_cli.py",
+      "tests.test_context_and_costs": "tests/test_context_and_costs.py",
+      "tests.test_deep_scan": "tests/test_deep_scan.py",
+      "tests.test_e2e_pipeline": "tests/test_e2e_pipeline.py",
+      "tests.test_full_scan": "tests/test_full_scan.py",
+      "tests.test_hardening": "tests/test_hardening.py",
+      "tests.test_mcp_server": "tests/test_mcp_server.py",
+      "tests.test_memory_governance": "tests/test_memory_governance.py",
+      "tests.test_multi_provider_adapter": "tests/test_multi_provider_adapter.py",
+      "tests.test_pdf": "tests/test_pdf.py",
+      "tests.test_planner": "tests/test_planner.py",
+      "tests.test_private_artifacts": "tests/test_private_artifacts.py",
+      "tests.test_private_checkpoint_layout": "tests/test_private_checkpoint_layout.py",
+      "tests.test_repo": "tests/test_repo.py",
+      "tests.test_three_skill_orchestration": "tests/test_three_skill_orchestration.py",
+      "tests.test_usage_proxy": "tests/test_usage_proxy.py",
+      "tests.test_v2_refined": "tests/test_v2_refined.py"
+    },
+    "edges": [
+      [
+        "feat.low_cost_skill.tests.test_skill",
+        "feat.low_cost_skill.skill_low_cost"
+      ],
+      [
+        "src.adapters",
+        "src.adapters.provider"
+      ],
+      [
+        "src.adapters.provider",
+        "src.core.execution_result"
+      ],
+      [
+        "src.adapters.provider",
+        "src.core.executor"
+      ],
+      [
+        "src.adaptive",
+        "src.adaptive.feedback"
+      ],
+      [
+        "src.adaptive",
+        "src.adaptive.retrieval"
+      ],
+      [
+        "src.adaptive",
+        "src.adaptive.schema"
+      ],
+      [
+        "src.adaptive",
+        "src.adaptive.store"
+      ],
+      [
+        "src.adaptive.evaluation",
+        "src.adaptive.schema"
+      ],
+      [
+        "src.adaptive.redaction",
+        "src.adaptive.schema"
+      ],
+      [
+        "src.adaptive.research",
+        "src.adaptive.retrieval"
+      ],
+      [
+        "src.adaptive.research",
+        "src.adaptive.schema"
+      ],
+      [
+        "src.adaptive.retrieval",
+        "src.adaptive.schema"
+      ],
+      [
+        "src.adaptive.store",
+        "src.adaptive.evaluation"
+      ],
+      [
+        "src.adaptive.store",
+        "src.adaptive.feedback"
+      ],
+      [
+        "src.adaptive.store",
+        "src.adaptive.injection"
+      ],
+      [
+        "src.adaptive.store",
+        "src.adaptive.redaction"
+      ],
+      [
+        "src.adaptive.store",
+        "src.adaptive.retrieval"
+      ],
+      [
+        "src.adaptive.store",
+        "src.adaptive.schema"
+      ],
+      [
+        "src.budget.estimator",
+        "src.models.registry"
+      ],
+      [
+        "src.checkpoint.manager",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "src.checkpoint.manager",
+        "src.output.artifact_manager"
+      ],
+      [
+        "src.cli",
+        "src.cli.main"
+      ],
+      [
+        "src.cli.__main__",
+        "src.cli.main"
+      ],
+      [
+        "src.cli.main",
+        "src.adapters.provider"
+      ],
+      [
+        "src.cli.main",
+        "src.checkpoint.manager"
+      ],
+      [
+        "src.cli.main",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "src.cli.main",
+        "src.core.engine"
+      ],
+      [
+        "src.cli.main",
+        "src.core.executor"
+      ],
+      [
+        "src.cli.main",
+        "src.core.modes"
+      ],
+      [
+        "src.cli.main",
+        "src.core.planner"
+      ],
+      [
+        "src.cli.main",
+        "src.core.task"
+      ],
+      [
+        "src.cli.main",
+        "src.deep_scan"
+      ],
+      [
+        "src.cli.main",
+        "src.full_scan"
+      ],
+      [
+        "src.cli.main",
+        "src.mcp.server"
+      ],
+      [
+        "src.cli.main",
+        "src.observability.manifest_view"
+      ],
+      [
+        "src.core.context_resolver",
+        "src.core.context"
+      ],
+      [
+        "src.core.context_resolver",
+        "src.core.runtime_config"
+      ],
+      [
+        "src.core.engine",
+        "src.budget.estimator"
+      ],
+      [
+        "src.core.engine",
+        "src.budget.state"
+      ],
+      [
+        "src.core.engine",
+        "src.checkpoint.manager"
+      ],
+      [
+        "src.core.engine",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "src.core.engine",
+        "src.core.context"
+      ],
+      [
+        "src.core.engine",
+        "src.core.context_resolver"
+      ],
+      [
+        "src.core.engine",
+        "src.core.execution_result"
+      ],
+      [
+        "src.core.engine",
+        "src.core.executor"
+      ],
+      [
+        "src.core.engine",
+        "src.core.modes"
+      ],
+      [
+        "src.core.engine",
+        "src.core.notifications"
+      ],
+      [
+        "src.core.engine",
+        "src.core.orchestrator"
+      ],
+      [
+        "src.core.engine",
+        "src.core.planner"
+      ],
+      [
+        "src.core.engine",
+        "src.core.route_learning"
+      ],
+      [
+        "src.core.engine",
+        "src.core.runtime_config"
+      ],
+      [
+        "src.core.engine",
+        "src.core.task"
+      ],
+      [
+        "src.core.engine",
+        "src.ingestion.assets"
+      ],
+      [
+        "src.core.engine",
+        "src.ingestion.repository"
+      ],
+      [
+        "src.core.engine",
+        "src.ingestion.router"
+      ],
+      [
+        "src.core.engine",
+        "src.memory.metrics"
+      ],
+      [
+        "src.core.engine",
+        "src.memory.store"
+      ],
+      [
+        "src.core.engine",
+        "src.models.registry"
+      ],
+      [
+        "src.core.engine",
+        "src.models.router"
+      ],
+      [
+        "src.core.engine",
+        "src.output.artifact_manager"
+      ],
+      [
+        "src.core.engine",
+        "src.output.manager"
+      ],
+      [
+        "src.core.executor",
+        "src.core.execution_result"
+      ],
+      [
+        "src.core.orchestrator",
+        "src.memory.governance"
+      ],
+      [
+        "src.core.planner",
+        "src.core.context"
+      ],
+      [
+        "src.core.policy",
+        "src.budget.state"
+      ],
+      [
+        "src.core.policy",
+        "src.core.modes"
+      ],
+      [
+        "src.core.task",
+        "src.core.modes"
+      ],
+      [
+        "src.deep_scan",
+        "src.full_scan"
+      ],
+      [
+        "src.ingestion.router",
+        "src.core.context"
+      ],
+      [
+        "src.ingestion.router",
+        "src.ingestion.assets"
+      ],
+      [
+        "src.ingestion.router",
+        "src.ingestion.pdf"
+      ],
+      [
+        "src.ingestion.router",
+        "src.ingestion.repository"
+      ],
+      [
+        "src.ingestion.router",
+        "src.ingestion.structured"
+      ],
+      [
+        "src.ingestion.router",
+        "src.ingestion.text"
+      ],
+      [
+        "src.mcp",
+        "src.mcp.server"
+      ],
+      [
+        "src.mcp.__main__",
+        "src.mcp.server"
+      ],
+      [
+        "src.mcp.server",
+        "src.adapters.provider"
+      ],
+      [
+        "src.mcp.server",
+        "src.checkpoint.manager"
+      ],
+      [
+        "src.mcp.server",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "src.mcp.server",
+        "src.core.engine"
+      ],
+      [
+        "src.mcp.server",
+        "src.core.executor"
+      ],
+      [
+        "src.mcp.server",
+        "src.core.modes"
+      ],
+      [
+        "src.mcp.server",
+        "src.core.task"
+      ],
+      [
+        "src.mcp.server",
+        "src.observability.manifest_view"
+      ],
+      [
+        "src.memory.governance",
+        "src.memory.safety"
+      ],
+      [
+        "src.memory.knowledge_pack",
+        "src.memory.governance"
+      ],
+      [
+        "src.memory.knowledge_pack",
+        "src.memory.safety"
+      ],
+      [
+        "src.memory.retrieval",
+        "src.memory.governance"
+      ],
+      [
+        "src.memory.review",
+        "src.memory.governance"
+      ],
+      [
+        "src.memory.store",
+        "src.memory.governance"
+      ],
+      [
+        "src.memory.store",
+        "src.memory.lifecycle"
+      ],
+      [
+        "src.memory.store",
+        "src.memory.retrieval"
+      ],
+      [
+        "src.memory.store",
+        "src.memory.safety"
+      ],
+      [
+        "src.models.router",
+        "src.budget.state"
+      ],
+      [
+        "src.models.router",
+        "src.core.modes"
+      ],
+      [
+        "src.models.router",
+        "src.core.policy"
+      ],
+      [
+        "src.models.router",
+        "src.core.route_learning"
+      ],
+      [
+        "src.models.router",
+        "src.models.registry"
+      ],
+      [
+        "src.observability",
+        "src.observability.manifest_view"
+      ],
+      [
+        "src.observability.manifest_view",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "src.output.manager",
+        "src.budget.state"
+      ],
+      [
+        "src.output.manager",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "tests.test_adaptive_memory",
+        "src.adaptive.evaluation"
+      ],
+      [
+        "tests.test_adaptive_memory",
+        "src.adaptive.feedback"
+      ],
+      [
+        "tests.test_adaptive_memory",
+        "src.adaptive.injection"
+      ],
+      [
+        "tests.test_adaptive_memory",
+        "src.adaptive.redaction"
+      ],
+      [
+        "tests.test_adaptive_memory",
+        "src.adaptive.research"
+      ],
+      [
+        "tests.test_adaptive_memory",
+        "src.adaptive.retrieval"
+      ],
+      [
+        "tests.test_adaptive_memory",
+        "src.adaptive.schema"
+      ],
+      [
+        "tests.test_adaptive_memory",
+        "src.adaptive.store"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.core.engine"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.core.route_learning"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.core.task"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.memory.governance"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.memory.knowledge_pack"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.memory.metrics"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.memory.retrieval"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.memory.review"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.memory.safety"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.memory.store"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.models.registry"
+      ],
+      [
+        "tests.test_advanced_memory",
+        "src.models.router"
+      ],
+      [
+        "tests.test_checkpoint_retention",
+        "src.checkpoint.manager"
+      ],
+      [
+        "tests.test_checkpoint_retention",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "tests.test_cli",
+        "src.cli.main"
+      ],
+      [
+        "tests.test_context_and_costs",
+        "src.core.engine"
+      ],
+      [
+        "tests.test_context_and_costs",
+        "src.core.execution_result"
+      ],
+      [
+        "tests.test_context_and_costs",
+        "src.core.executor"
+      ],
+      [
+        "tests.test_context_and_costs",
+        "src.core.modes"
+      ],
+      [
+        "tests.test_context_and_costs",
+        "src.core.planner"
+      ],
+      [
+        "tests.test_context_and_costs",
+        "src.core.runtime_config"
+      ],
+      [
+        "tests.test_context_and_costs",
+        "src.core.task"
+      ],
+      [
+        "tests.test_context_and_costs",
+        "src.output.artifact_manager"
+      ],
+      [
+        "tests.test_deep_scan",
+        "src.cli.main"
+      ],
+      [
+        "tests.test_deep_scan",
+        "src.deep_scan"
+      ],
+      [
+        "tests.test_deep_scan",
+        "src.full_scan"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.core.context"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.core.engine"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.core.executor"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.core.modes"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.core.planner"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.core.task"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.ingestion.repository"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.ingestion.router"
+      ],
+      [
+        "tests.test_e2e_pipeline",
+        "src.output.artifact_manager"
+      ],
+      [
+        "tests.test_full_scan",
+        "src.full_scan"
+      ],
+      [
+        "tests.test_hardening",
+        "src.budget.state"
+      ],
+      [
+        "tests.test_hardening",
+        "src.checkpoint.manager"
+      ],
+      [
+        "tests.test_hardening",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "tests.test_hardening",
+        "src.core.engine"
+      ],
+      [
+        "tests.test_hardening",
+        "src.core.executor"
+      ],
+      [
+        "tests.test_hardening",
+        "src.core.notifications"
+      ],
+      [
+        "tests.test_hardening",
+        "src.core.task"
+      ],
+      [
+        "tests.test_hardening",
+        "src.ingestion.router"
+      ],
+      [
+        "tests.test_hardening",
+        "src.models.router"
+      ],
+      [
+        "tests.test_hardening",
+        "src.output.artifact_manager"
+      ],
+      [
+        "tests.test_mcp_server",
+        "src.mcp.server"
+      ],
+      [
+        "tests.test_memory_governance",
+        "src.core.context"
+      ],
+      [
+        "tests.test_memory_governance",
+        "src.core.orchestrator"
+      ],
+      [
+        "tests.test_memory_governance",
+        "src.memory.lifecycle"
+      ],
+      [
+        "tests.test_memory_governance",
+        "src.memory.safety"
+      ],
+      [
+        "tests.test_memory_governance",
+        "src.memory.store"
+      ],
+      [
+        "tests.test_multi_provider_adapter",
+        "src.adapters.provider"
+      ],
+      [
+        "tests.test_multi_provider_adapter",
+        "src.core.execution_result"
+      ],
+      [
+        "tests.test_pdf",
+        "src.ingestion.pdf"
+      ],
+      [
+        "tests.test_planner",
+        "src.core.planner"
+      ],
+      [
+        "tests.test_private_artifacts",
+        "src.output.artifact_manager"
+      ],
+      [
+        "tests.test_private_checkpoint_layout",
+        "src.checkpoint.manager"
+      ],
+      [
+        "tests.test_repo",
+        "src.ingestion.repository"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.checkpoint.manifest"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.core.context"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.core.engine"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.core.executor"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.core.orchestrator"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.core.planner"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.core.runtime_config"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.core.task"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.ingestion.router"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.models.router"
+      ],
+      [
+        "tests.test_three_skill_orchestration",
+        "src.output.artifact_manager"
+      ],
+      [
+        "tests.test_usage_proxy",
+        "examples.backend.fastapi.usage_proxy"
+      ],
+      [
+        "tests.test_v2_refined",
+        "src.core.engine"
+      ],
+      [
+        "tests.test_v2_refined",
+        "src.core.executor"
+      ],
+      [
+        "tests.test_v2_refined",
+        "src.core.modes"
+      ],
+      [
+        "tests.test_v2_refined",
+        "src.core.planner"
+      ],
+      [
+        "tests.test_v2_refined",
+        "src.core.task"
+      ]
+    ],
+    "duplicate_candidates": [
+      [
+        "plugin/tests/test_plugin.py:30",
+        "plugin/tests/test_plugin.py:117"
+      ],
+      [
+        "src/ingestion/structured.py:14",
+        "src/ingestion/text.py:18"
+      ]
+    ],
+    "parse_boundaries": [
+      ".test_private_artifacts/full-scan/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts/full-scan2/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts/tmp-commit/focused/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts/tmp-push/core/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts/tmp-push2/core/test_scan_reports_file_line_an0/sample.py",
+      ".test_private_artifacts/tmp-x/core/test_scan_reports_file_line_an0/sample.py"
+    ],
+    "mermaid": "%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ffffff','primaryTextColor':'#000000','primaryBorderColor':'#000000','lineColor':'#000000','background':'#ffffff'}}}%%\nflowchart LR\n  n0[\"\"]\n  n1[\"examples\"]\n  n2[\"feat\"]\n  n3[\"plugin\"]\n  n4[\"src.adapters\"]\n  n5[\"src.adaptive\"]\n  n6[\"src.budget\"]\n  n7[\"src.checkpoint\"]\n  n8[\"src.cli\"]\n  n9[\"src.core\"]\n  n10[\"src.deep_scan\"]\n  n11[\"src.full_scan\"]\n  n12[\"src.ingestion\"]\n  n13[\"src.mcp\"]\n  n14[\"src.memory\"]\n  n15[\"src.models\"]\n  n16[\"src.observability\"]\n  n17[\"src.output\"]\n  n18[\"tests\"]\n  n4 --> n9\n  n6 --> n15\n  n7 --> n17\n  n8 --> n4\n  n8 --> n7\n  n8 --> n9\n  n8 --> n10\n  n8 --> n11\n  n8 --> n13\n  n8 --> n16\n  n9 --> n6\n  n9 --> n7\n  n9 --> n12\n  n9 --> n14\n  n9 --> n15\n  n9 --> n17\n  n10 --> n11\n  n12 --> n9\n  n13 --> n4\n  n13 --> n7\n  n13 --> n9\n  n13 --> n16\n  n15 --> n6\n  n15 --> n9\n  n16 --> n7\n  n17 --> n6\n  n17 --> n7\n  n18 --> n1\n  n18 --> n4\n  n18 --> n5\n  n18 --> n6\n  n18 --> n7\n  n18 --> n8\n  n18 --> n9\n  n18 --> n10\n  n18 --> n11\n  n18 --> n12\n  n18 --> n13\n  n18 --> n14\n  n18 --> n15\n  n18 --> n17",
+    "stdlib_imports": [
+      "__future__",
+      "abc",
+      "argparse",
+      "ast",
+      "asyncio",
+      "base64",
+      "collections",
+      "csv",
+      "dataclasses",
+      "datetime",
+      "decimal",
+      "enum",
+      "hashlib",
+      "html",
+      "importlib",
+      "io",
+      "json",
+      "logging",
+      "math",
+      "mimetypes",
+      "os",
+      "pathlib",
+      "re",
+      "secrets",
+      "shutil",
+      "sqlite3",
+      "subprocess",
+      "sys",
+      "tempfile",
+      "threading",
+      "time",
+      "typing",
+      "unittest",
+      "urllib",
+      "uuid",
+      "warnings",
+      "xml"
+    ],
+    "unresolved_imports": [
+      "agents",
+      "aioredis",
+      "alerts",
+      "fastapi",
+      "fastapi.testclient",
+      "httpx",
+      "install",
+      "pydantic",
+      "pypdf",
+      "pytest",
+      "reportlab.pdfgen",
+      "requests",
+      "scanner"
+    ],
+    "legend": "Solid arrows: observed Python imports. Folder groups only; dynamic imports and data flow require review."
+  },
+  "github": {
+    "local_head": "be79807f19a0b38842401e8967a7390826d51984",
+    "dirty": true,
+    "remote_head": "585f8380ca593f1b7cf7cc2d118f6f31311483bb",
+    "comparison": {
+      "status": "ahead",
+      "ahead_by": 2,
+      "behind_by": 0,
+      "total_commits": 2
+    },
+    "changed_files": [
+      ".github/workflows/test.yml",
+      "AGENTS.md",
+      "docs/DEVELOPMENT.md",
+      "docs/agentcore-audit-remediation.md",
+      "examples/backend/express/package-lock.json",
+      "examples/backend/express/package.json",
+      "package-lock.json",
+      "package.json",
+      "packages/agentcore-assistant/package.json",
+      "packages/agentcore-assistant/src/config.ts",
+      "packages/agentcore-assistant/test/agent.test.cjs",
+      "packages/agentcore-assistant/test/agent.test.js",
+      "packages/agentcore-mcp/package.json",
+      "packages/agentcore-mcp/src/server.ts",
+      "packages/agentcore-mcp/src/tools/task.ts",
+      "packages/agentcore-mcp/test/server.test.cjs",
+      "packages/agentcore-mcp/test/server.test.js",
+      "packages/agentcore-types/package.json",
+      "packages/agentcore-types/src/bridge.ts",
+      "packages/agentcore-types/src/budget.ts",
+      "packages/agentcore-types/src/task.ts",
+      "packages/agentcore-types/src/validation.ts",
+      "packages/agentcore-types/test/events.test.cjs",
+      "src/checkpoint/manager.py",
+      "src/checkpoint/manifest.py",
+      "src/cli/main.py",
+      "tests/test_checkpoint_retention.py",
+      "tests/test_usage_proxy.py"
+    ],
+    "comparison_boundary": "GitHub file list may be truncated; compares committed HEAD, not dirty files."
+  },
+  "sources": [
+    {
+      "url": "https://api.github.com/repos/ZERO1zx1/AgentCore",
+      "checked_at": "2026-12-05T11:41:11.214217+00:00",
+      "status": "FETCHED",
+      "source_type": "primary",
+      "untrusted": true,
+      "sha256": "5bd991aa972bbb5967657c69fb94eeea55efbe5a76e7e1e507b6bba92598ea9a"
+    },
+    {
+      "url": "https://api.github.com/repos/ZERO1zx1/AgentCore/commits/main",
+      "checked_at": "2026-12-05T11:41:12.320010+00:00",
+      "status": "FETCHED",
+      "source_type": "primary",
+      "untrusted": true,
+      "sha256": "fb3d5bc5bfc3b0a17b13fc546d4c369f3416a441020b9f49f9a069fe8495d9d2"
+    },
+    {
+      "url": "https://api.github.com/repos/ZERO1zx1/AgentCore/compare/be79807f19a0b38842401e8967a7390826d51984...585f8380ca593f1b7cf7cc2d118f6f31311483bb",
+      "checked_at": "2026-12-05T11:41:13.352385+00:00",
+      "status": "FETCHED",
+      "source_type": "primary",
+      "untrusted": true,
+      "sha256": "f984457b48224c268c940ad7e975c1831398e2a8c6c4c6f0d5d4b7a9043df4ef"
+    },
+    {
+      "url": "https://pypi.org/pypi/pypdf/json",
+      "checked_at": "2026-12-05T11:41:14.064346+00:00",
+      "status": "FETCHED",
+      "source_type": "primary",
+      "untrusted": true,
+      "sha256": "bce2854bd6102fd685cc1a871c14d7a4169ec639ab77141ef01b164facf37e80"
+    },
+    {
+      "url": "https://api.github.com/repos/py-pdf/pypdf",
+      "checked_at": "2026-12-05T11:41:14.750058+00:00",
+      "status": "FETCHED",
+      "source_type": "primary",
+      "untrusted": true,
+      "sha256": "3239f72096d6e88e13e2df54a1a3e6377a3d777b735c42cd49f40582b2a9f430"
+    },
+    {
+      "url": "https://api.github.com/repos/py-pdf/pypdf/commits/main",
+      "checked_at": "2026-12-05T11:41:15.439842+00:00",
+      "status": "FETCHED",
+      "source_type": "primary",
+      "untrusted": true,
+      "sha256": "85bb6fb4b43b7a9f628e12a08a48733c3c5a97bfb28cf85caeff314143c5641c"
+    },
+    {
+      "url": "https://api.github.com/repos/py-pdf/pypdf/git/trees/456b58c962176dc5cacaf01e5ebcda6930765c80?recursive=1",
+      "checked_at": "2026-12-05T11:41:16.324425+00:00",
+      "status": "FETCHED",
+      "source_type": "primary",
+      "untrusted": true,
+      "sha256": "46f173e015a3431b4677fcc40f1fc532ee9e84d381a1b74512c75727bef9e655"
+    },
+    {
+      "url": "https://api.github.com/repos/py-pdf/pypdf/contents/CHANGELOG.md?ref=456b58c962176dc5cacaf01e5ebcda6930765c80",
+      "checked_at": "2026-12-05T11:41:17.557417+00:00",
+      "status": "FETCHED",
+      "source_type": "primary",
+      "untrusted": true,
+      "sha256": "bb34ac8c2073acb647d7e801199e1f9390b56b61b7fe2cd5136b2528f8650a0d"
+    },
+    {
+      "url": "https://api.github.com/repos/py-pdf/pypdf/contents/README.md?ref=456b58c962176dc5cacaf01e5ebcda6930765c80",
+      "checked_at": "2026-12-05T11:41:18.182596+00:00",
+      "status": "FETCHED",
+      "source_type": "primary",
+      "untrusted": true,
+      "sha256": "2dd20b4d59698a19fa9c01a5bba1a6eae4630e3c9ae38860c471a579fcffe179"
+    }
+  ],
+  "boundaries": [
+    {
+      "url": "https://api.github.com/repos/py-pdf/pypdf/contents/.github/SECURITY.md?ref=456b58c962176dc5cacaf01e5ebcda6930765c80",
+      "status": "UNKNOWN",
+      "reason": "HTTPError"
+    },
+    {
+      "url": "https://api.github.com/repos/py-pdf/pypdf/contents/.github/scripts/check_gh_pages_updates.py?ref=456b58c962176dc5cacaf01e5ebcda6930765c80",
+      "status": "UNKNOWN",
+      "reason": "HTTPError"
+    },
+    {
+      "url": "https://api.github.com/repos/py-pdf/pypdf/contents/.github/scripts/check_pr_title.py?ref=456b58c962176dc5cacaf01e5ebcda6930765c80",
+      "status": "UNKNOWN",
+      "reason": "HTTPError"
+    }
+  ],
+  "upstream": [
+    {
+      "repository": "py-pdf/pypdf",
+      "status": "COLLECTED",
+      "archived": false,
+      "pushed_at": "2026-12-04T10:57:58Z",
+      "license": "NOASSERTION",
+      "documents": [
+        {
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/py-pdf/pypdf/blob/456b58c962176dc5cacaf01e5ebcda6930765c80/CHANGELOG.md",
+          "sha256": "bee5a2c19fe7d94690aab94b9c2840686b4572b6df989d711fea9ce741bcade1",
+          "bytes": 93430,
+          "heading_count": 671,
+          "untrusted": true
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/py-pdf/pypdf/blob/456b58c962176dc5cacaf01e5ebcda6930765c80/README.md",
+          "sha256": "1a75f21eb5375d5581401b81feafc33c97a8a0a4bb723402609c24a6f06e5a0a",
+          "bytes": 4858,
+          "heading_count": 7,
+          "untrusted": true
+        }
+      ],
+      "source_samples": [],
+      "commit": "456b58c962176dc5cacaf01e5ebcda6930765c80",
+      "tree_truncated": false,
+      "source_files": [
+        ".github/scripts/check_gh_pages_updates.py",
+        ".github/scripts/check_pr_title.py",
+        ".github/scripts/check_urls.py",
+        "docs/conf.py",
+        "make_release.py",
+        "pypdf/__init__.py",
+        "pypdf/_cmap.py",
+        "pypdf/_codecs/__init__.py",
+        "pypdf/_codecs/_codecs.py",
+        "pypdf/_codecs/adobe_glyphs.py",
+        "pypdf/_codecs/core_font_metrics.py",
+        "pypdf/_codecs/pdfdoc.py",
+        "pypdf/_codecs/std.py",
+        "pypdf/_codecs/symbol.py",
+        "pypdf/_codecs/zapfding.py",
+        "pypdf/_configuration.py",
+        "pypdf/_crypt_providers/__init__.py",
+        "pypdf/_crypt_providers/_base.py",
+        "pypdf/_crypt_providers/_cryptography.py",
+        "pypdf/_crypt_providers/_fallback.py",
+        "pypdf/_crypt_providers/_pycryptodome.py",
+        "pypdf/_doc_common.py",
+        "pypdf/_encryption.py",
+        "pypdf/_page.py",
+        "pypdf/_page_labels.py",
+        "pypdf/_protocols.py",
+        "pypdf/_reader.py",
+        "pypdf/_text_extraction/__init__.py",
+        "pypdf/_text_extraction/_layout_mode/__init__.py",
+        "pypdf/_text_extraction/_layout_mode/_fixed_width_page.py",
+        "pypdf/_text_extraction/_layout_mode/_text_state_manager.py",
+        "pypdf/_text_extraction/_layout_mode/_text_state_params.py",
+        "pypdf/_text_extraction/_text_extractor.py",
+        "pypdf/_utils.py",
+        "pypdf/_version.py",
+        "pypdf/_writer.py",
+        "pypdf/actions/__init__.py",
+        "pypdf/actions/_actions.py",
+        "pypdf/annotations/__init__.py",
+        "pypdf/annotations/_base.py",
+        "pypdf/annotations/_markup_annotations.py",
+        "pypdf/annotations/_non_markup_annotations.py",
+        "pypdf/constants.py",
+        "pypdf/errors.py",
+        "pypdf/filters.py",
+        "pypdf/generic/__init__.py",
+        "pypdf/generic/_appearance_stream.py",
+        "pypdf/generic/_base.py",
+        "pypdf/generic/_color.py",
+        "pypdf/generic/_data_structures.py",
+        "pypdf/generic/_files.py",
+        "pypdf/generic/_fit.py",
+        "pypdf/generic/_font.py",
+        "pypdf/generic/_image_inline.py",
+        "pypdf/generic/_image_xobject.py",
+        "pypdf/generic/_link.py",
+        "pypdf/generic/_outline.py",
+        "pypdf/generic/_rectangle.py",
+        "pypdf/generic/_utils.py",
+        "pypdf/generic/_viewerpref.py",
+        "pypdf/pagerange.py",
+        "pypdf/papersizes.py",
+        "pypdf/types.py",
+        "pypdf/xmp.py",
+        "resources/afm_to_dataclass.py",
+        "tests/__init__.py",
+        "tests/bench.py",
+        "tests/conftest.py",
+        "tests/generic/__init__.py",
+        "tests/generic/test_appearance_stream.py",
+        "tests/generic/test_base.py",
+        "tests/generic/test_color.py",
+        "tests/generic/test_data_structures.py",
+        "tests/generic/test_files.py",
+        "tests/generic/test_font.py",
+        "tests/generic/test_image_inline.py",
+        "tests/generic/test_image_xobject.py",
+        "tests/generic/test_link.py",
+        "tests/generic/test_utils.py",
+        "tests/generic/test_viewerpref.py",
+        "tests/scripts/__init__.py",
+        "tests/scripts/test_example_files.py",
+        "tests/scripts/test_make_release.py",
+        "tests/test_actions.py",
+        "tests/test_annotations.py",
+        "tests/test_cmap.py",
+        "tests/test_codecs.py",
+        "tests/test_configuration.py",
+        "tests/test_constants.py",
+        "tests/test_doc_common.py",
+        "tests/test_encryption.py",
+        "tests/test_filters.py",
+        "tests/test_forms.py",
+        "tests/test_generic.py",
+        "tests/test_images.py",
+        "tests/test_merger.py",
+        "tests/test_page.py",
+        "tests/test_page_labels.py",
+        "tests/test_pagerange.py",
+        "tests/test_papersizes.py"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "title": "Broad exception handler",
+      "location": ".test_private_artifacts/full-scan/test_scan_reports_file_line_an0/sample.py:2",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content .test_private_artifacts/full-scan/test_scan_reports_file_line_an0/sample.py | Select-Object -Skip 0 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall .test_private_artifacts/full-scan/test_scan_reports_file_line_an0/sample.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Possible hardcoded secret",
+      "location": ".test_private_artifacts/full-scan-output/2026-10-09/fast/report.md:14",
+      "severity": "HIGH",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "A credential-like assignment is present in source.",
+      "root_cause_hypothesis": "The value may be a test/example value.",
+      "confidence": 0.72,
+      "impact": "Scope=file | Blast=all readers | Timing=on next deploy | Recovery=rotate secret",
+      "reproduce": "rg -n -i 'api[_-]?key|password|secret|token' .test_private_artifacts/full-scan-output/2026-10-09/fast/report.md",
+      "fix": "Move the value to environment/secret storage and rotate any real credential.",
+      "revalidate": "rg -n -i 'api[_-]?key|password|secret|token' .test_private_artifacts/full-scan-output/2026-10-09/fast/report.md",
+      "expected": "No credential-like literal",
+      "actual": "[REDACTED credential-like assignment]",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": "Secret validity requires external credential review."
+    },
+    {
+      "title": "Possible hardcoded secret",
+      "location": ".test_private_artifacts/full-scan-output/2026-10-09/fast/report.md:32",
+      "severity": "HIGH",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "A credential-like assignment is present in source.",
+      "root_cause_hypothesis": "The value may be a test/example value.",
+      "confidence": 0.72,
+      "impact": "Scope=file | Blast=all readers | Timing=on next deploy | Recovery=rotate secret",
+      "reproduce": "rg -n -i 'api[_-]?key|password|secret|token' .test_private_artifacts/full-scan-output/2026-10-09/fast/report.md",
+      "fix": "Move the value to environment/secret storage and rotate any real credential.",
+      "revalidate": "rg -n -i 'api[_-]?key|password|secret|token' .test_private_artifacts/full-scan-output/2026-10-09/fast/report.md",
+      "expected": "No credential-like literal",
+      "actual": "[REDACTED credential-like assignment]",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": "Secret validity requires external credential review."
+    },
+    {
+      "title": "Possible hardcoded secret",
+      "location": ".test_private_artifacts/full-scan-output/2026-10-09/fast/report.md:50",
+      "severity": "HIGH",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "A credential-like assignment is present in source.",
+      "root_cause_hypothesis": "The value may be a test/example value.",
+      "confidence": 0.72,
+      "impact": "Scope=file | Blast=all readers | Timing=on next deploy | Recovery=rotate secret",
+      "reproduce": "rg -n -i 'api[_-]?key|password|secret|token' .test_private_artifacts/full-scan-output/2026-10-09/fast/report.md",
+      "fix": "Move the value to environment/secret storage and rotate any real credential.",
+      "revalidate": "rg -n -i 'api[_-]?key|password|secret|token' .test_private_artifacts/full-scan-output/2026-10-09/fast/report.md",
+      "expected": "No credential-like literal",
+      "actual": "[REDACTED credential-like assignment]",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": "Secret validity requires external credential review."
+    },
+    {
+      "title": "Broad exception handler",
+      "location": ".test_private_artifacts/full-scan2/test_scan_reports_file_line_an0/sample.py:2",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content .test_private_artifacts/full-scan2/test_scan_reports_file_line_an0/sample.py | Select-Object -Skip 0 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall .test_private_artifacts/full-scan2/test_scan_reports_file_line_an0/sample.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": ".test_private_artifacts/tmp-commit/focused/test_scan_reports_file_line_an0/sample.py:2",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content .test_private_artifacts/tmp-commit/focused/test_scan_reports_file_line_an0/sample.py | Select-Object -Skip 0 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall .test_private_artifacts/tmp-commit/focused/test_scan_reports_file_line_an0/sample.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": ".test_private_artifacts/tmp-push/core/test_scan_reports_file_line_an0/sample.py:2",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content .test_private_artifacts/tmp-push/core/test_scan_reports_file_line_an0/sample.py | Select-Object -Skip 0 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall .test_private_artifacts/tmp-push/core/test_scan_reports_file_line_an0/sample.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": ".test_private_artifacts/tmp-push2/core/test_scan_reports_file_line_an0/sample.py:2",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content .test_private_artifacts/tmp-push2/core/test_scan_reports_file_line_an0/sample.py | Select-Object -Skip 0 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall .test_private_artifacts/tmp-push2/core/test_scan_reports_file_line_an0/sample.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": ".test_private_artifacts/tmp-x/core/test_scan_reports_file_line_an0/sample.py:2",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content .test_private_artifacts/tmp-x/core/test_scan_reports_file_line_an0/sample.py | Select-Object -Skip 0 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall .test_private_artifacts/tmp-x/core/test_scan_reports_file_line_an0/sample.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Unresolved implementation marker",
+      "location": "docs/AI_AGENT_ARCHITECTURE.md:39",
+      "severity": "LOW",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The source contains an explicit follow-up marker.",
+      "root_cause_hypothesis": "It may be documentation rather than unfinished behavior.",
+      "confidence": 0.45,
+      "impact": "Scope=file | Blast=unknown | Timing=unknown | Recovery=manual review",
+      "reproduce": "rg -n 'TODO|FIXME' docs/AI_AGENT_ARCHITECTURE.md",
+      "fix": "Resolve or document the marker.",
+      "revalidate": "rg -n 'TODO|FIXME' docs/AI_AGENT_ARCHITECTURE.md",
+      "expected": "No unresolved marker",
+      "actual": "| `search_text` | Find symbols, secrets, TODOs, and contracts | LOW |",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "examples/backend/fastapi/usage_proxy.py:156",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content examples/backend/fastapi/usage_proxy.py | Select-Object -Skip 153 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall examples/backend/fastapi/usage_proxy.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "feat/low_cost_skill/skill_low_cost.py:21",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content feat/low_cost_skill/skill_low_cost.py | Select-Object -Skip 18 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall feat/low_cost_skill/skill_low_cost.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "feat/low_cost_skill/skill_low_cost.py:109",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content feat/low_cost_skill/skill_low_cost.py | Select-Object -Skip 106 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall feat/low_cost_skill/skill_low_cost.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "feat/low_cost_skill/skill_low_cost.py:145",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content feat/low_cost_skill/skill_low_cost.py | Select-Object -Skip 142 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall feat/low_cost_skill/skill_low_cost.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "plugin/scanner.py:195",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content plugin/scanner.py | Select-Object -Skip 192 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall plugin/scanner.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Unresolved implementation marker",
+      "location": "src/full_scan.py:97",
+      "severity": "LOW",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The source contains an explicit follow-up marker.",
+      "root_cause_hypothesis": "It may be documentation rather than unfinished behavior.",
+      "confidence": 0.45,
+      "impact": "Scope=file | Blast=unknown | Timing=unknown | Recovery=manual review",
+      "reproduce": "rg -n 'TODO|FIXME' src/full_scan.py",
+      "fix": "Resolve or document the marker.",
+      "revalidate": "rg -n 'TODO|FIXME' src/full_scan.py",
+      "expected": "No unresolved marker",
+      "actual": "if \"TODO\" in line or \"FIXME\" in line:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Unresolved implementation marker",
+      "location": "src/full_scan.py:102",
+      "severity": "LOW",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The source contains an explicit follow-up marker.",
+      "root_cause_hypothesis": "It may be documentation rather than unfinished behavior.",
+      "confidence": 0.45,
+      "impact": "Scope=file | Blast=unknown | Timing=unknown | Recovery=manual review",
+      "reproduce": "rg -n 'TODO|FIXME' src/full_scan.py",
+      "fix": "Resolve or document the marker.",
+      "revalidate": "rg -n 'TODO|FIXME' src/full_scan.py",
+      "expected": "No unresolved marker",
+      "actual": "f\"rg -n 'TODO|FIXME' {rel}\", \"Resolve or document the marker.\", f\"rg -n 'TODO|FIXME' {rel}\",",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/adaptive/store.py:205",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/adaptive/store.py | Select-Object -Skip 202 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/adaptive/store.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/checkpoint/manager.py:69",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/checkpoint/manager.py | Select-Object -Skip 66 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/checkpoint/manager.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/cli/main.py:259",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/cli/main.py | Select-Object -Skip 256 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/cli/main.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/context_resolver.py:79",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/context_resolver.py | Select-Object -Skip 76 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/context_resolver.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/context_resolver.py:103",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/context_resolver.py | Select-Object -Skip 100 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/context_resolver.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/context_resolver.py:112",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/context_resolver.py | Select-Object -Skip 109 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/context_resolver.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/context_resolver.py:135",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/context_resolver.py | Select-Object -Skip 132 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/context_resolver.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/context_resolver.py:162",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/context_resolver.py | Select-Object -Skip 159 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/context_resolver.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/engine.py:257",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/engine.py | Select-Object -Skip 254 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/engine.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/engine.py:263",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/engine.py | Select-Object -Skip 260 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/engine.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/notifications.py:37",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/notifications.py | Select-Object -Skip 34 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/notifications.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/notifications.py:58",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/notifications.py | Select-Object -Skip 55 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/notifications.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/notifications.py:65",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/notifications.py | Select-Object -Skip 62 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/notifications.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/notifications.py:79",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/notifications.py | Select-Object -Skip 76 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/notifications.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/notifications.py:104",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/notifications.py | Select-Object -Skip 101 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/notifications.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/core/notifications.py:366",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/core/notifications.py | Select-Object -Skip 363 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/core/notifications.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/ingestion/repository.py:54",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/ingestion/repository.py | Select-Object -Skip 51 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/ingestion/repository.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/ingestion/repository.py:65",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/ingestion/repository.py | Select-Object -Skip 62 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/ingestion/repository.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/ingestion/repository.py:101",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/ingestion/repository.py | Select-Object -Skip 98 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/ingestion/repository.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "src/mcp/server.py:177",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content src/mcp/server.py | Select-Object -Skip 174 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall src/mcp/server.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "except Exception:",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Possible hardcoded secret",
+      "location": "tests/test_deep_scan.py:51",
+      "severity": "HIGH",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "A credential-like assignment is present in source.",
+      "root_cause_hypothesis": "The value may be a test/example value.",
+      "confidence": 0.72,
+      "impact": "Scope=file | Blast=all readers | Timing=on next deploy | Recovery=rotate secret",
+      "reproduce": "rg -n -i 'api[_-]?key|password|secret|token' tests/test_deep_scan.py",
+      "fix": "Move the value to environment/secret storage and rotate any real credential.",
+      "revalidate": "rg -n -i 'api[_-]?key|password|secret|token' tests/test_deep_scan.py",
+      "expected": "No credential-like literal",
+      "actual": "[REDACTED credential-like assignment]",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": "Secret validity requires external credential review."
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "tests/test_full_scan.py:11",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content tests/test_full_scan.py | Select-Object -Skip 8 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall tests/test_full_scan.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "source.write_text(\"def run():\\n    except Exception:\\n        pass\\n\", encoding=\"utf-8\")",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Broad exception handler",
+      "location": "tests/test_full_scan.py:26",
+      "severity": "MEDIUM",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "The code catches a broad exception class without visible classification.",
+      "root_cause_hypothesis": "The handler may intentionally be a boundary guard.",
+      "confidence": 0.58,
+      "impact": "Scope=module | Blast=all callers | Timing=on failure | Recovery=manual review",
+      "reproduce": "Get-Content tests/test_full_scan.py | Select-Object -Skip 23 -First 8",
+      "fix": "Catch the narrow exception types and preserve useful error context.",
+      "revalidate": "python -m compileall tests/test_full_scan.py",
+      "expected": "No broad catch at this boundary",
+      "actual": "source.write_text(\"except Exception:\\n    pass\\n\", encoding=\"utf-8\")",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": ""
+    },
+    {
+      "title": "Possible hardcoded secret",
+      "location": "tests/test_multi_provider_adapter.py:14",
+      "severity": "HIGH",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "A credential-like assignment is present in source.",
+      "root_cause_hypothesis": "The value may be a test/example value.",
+      "confidence": 0.72,
+      "impact": "Scope=file | Blast=all readers | Timing=on next deploy | Recovery=rotate secret",
+      "reproduce": "rg -n -i 'api[_-]?key|password|secret|token' tests/test_multi_provider_adapter.py",
+      "fix": "Move the value to environment/secret storage and rotate any real credential.",
+      "revalidate": "rg -n -i 'api[_-]?key|password|secret|token' tests/test_multi_provider_adapter.py",
+      "expected": "No credential-like literal",
+      "actual": "[REDACTED credential-like assignment]",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": "Secret validity requires external credential review."
+    },
+    {
+      "title": "Possible hardcoded secret",
+      "location": "tests/test_multi_provider_adapter.py:15",
+      "severity": "HIGH",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "A credential-like assignment is present in source.",
+      "root_cause_hypothesis": "The value may be a test/example value.",
+      "confidence": 0.72,
+      "impact": "Scope=file | Blast=all readers | Timing=on next deploy | Recovery=rotate secret",
+      "reproduce": "rg -n -i 'api[_-]?key|password|secret|token' tests/test_multi_provider_adapter.py",
+      "fix": "Move the value to environment/secret storage and rotate any real credential.",
+      "revalidate": "rg -n -i 'api[_-]?key|password|secret|token' tests/test_multi_provider_adapter.py",
+      "expected": "No credential-like literal",
+      "actual": "[REDACTED credential-like assignment]",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": "Secret validity requires external credential review."
+    },
+    {
+      "title": "Possible hardcoded secret",
+      "location": "tests/test_multi_provider_adapter.py:16",
+      "severity": "HIGH",
+      "finding_class": "STATIC-RISK",
+      "root_cause_proven": "A credential-like assignment is present in source.",
+      "root_cause_hypothesis": "The value may be a test/example value.",
+      "confidence": 0.72,
+      "impact": "Scope=file | Blast=all readers | Timing=on next deploy | Recovery=rotate secret",
+      "reproduce": "rg -n -i 'api[_-]?key|password|secret|token' tests/test_multi_provider_adapter.py",
+      "fix": "Move the value to environment/secret storage and rotate any real credential.",
+      "revalidate": "rg -n -i 'api[_-]?key|password|secret|token' tests/test_multi_provider_adapter.py",
+      "expected": "No credential-like literal",
+      "actual": "[REDACTED credential-like assignment]",
+      "status": "STATIC-RISK",
+      "proposed_by": "ai-agent",
+      "confirmed_by": "PENDING",
+      "evidence": "static source evidence",
+      "boundary_note": "Secret validity requires external credential review."
+    }
+  ],
+  "usage": {
+    "request_limit": 20,
+    "requests": 12,
+    "model_tokens": null,
+    "provider_cost": null
+  },
+  "coverage": {
+    "declarations": 330,
+    "selected": 1,
+    "processed": 1,
+    "unprocessed": 0,
+    "package_scope": [
+      "pypdf"
+    ]
+  },
+  "next_actions": [
+    "Review duplicate candidates and module ownership before moving code.",
+    "Check release notes, upstream source, compatibility and regression tests before upgrades.",
+    "Use Reddit as an optional lead; confirm claims with primary evidence.",
+    "Runtime, performance, license compatibility and AI synthesis remain unverified unless separately validated."
+  ],
+  "agent_plan": [
+    {
+      "phase": "discovery",
+      "status": "COLLECTED"
+    },
+    {
+      "phase": "planning",
+      "status": "COLLECTED"
+    },
+    {
+      "phase": "authorization",
+      "status": "APPROVED"
+    },
+    {
+      "phase": "external_research",
+      "status": "PARTIAL"
+    },
+    {
+      "phase": "verification",
+      "status": "STATIC_ONLY"
+    },
+    {
+      "phase": "synthesis",
+      "status": "DETERMINISTIC"
+    }
+  ]
+}

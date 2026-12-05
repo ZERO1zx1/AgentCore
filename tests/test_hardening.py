@@ -69,8 +69,8 @@ class HardeningTest(unittest.TestCase):
     def test_budget_snapshot_matches_charged_state(self):
         manager = BudgetManager(initial_budget=10)
         snapshot = manager.record_usage_snapshot("2.5")
-        self.assertEqual(snapshot["used"], 2.5)
-        self.assertEqual(snapshot["remaining"], 7.5)
+        self.assertEqual(snapshot["used"], "2.5")
+        self.assertEqual(snapshot["remaining"], "7.5")
 
     def test_fake_executor_uses_canonical_usage_keys(self):
         result = FakeExecutor().execute("test", "fake-local", "prompt")
