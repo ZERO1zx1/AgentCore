@@ -9,6 +9,8 @@ import subprocess
 from pathlib import Path
 from typing import Dict, Any, List, Optional
 
+_NATIVE_PATH = type(Path("."))
+
 
 def sanitize_filename(name: str) -> str:
     """Sanitize a filename, removing path separators and dangerous characters."""
@@ -73,8 +75,8 @@ class ArtifactManager:
         # Resolve existing symlinks before creating anything. A lexical prefix
         # check alone is insufficient because a task/category directory can be
         # a symlink to a location outside the artifact root.
-        base = Path(self.base_dir).resolve(strict=False)
-        candidate = Path(path).resolve(strict=False)
+        base = _NATIVE_PATH(self.base_dir).resolve(strict=False)
+        candidate = _NATIVE_PATH(path).resolve(strict=False)
         self._assert_contained(base, candidate)
         candidate.mkdir(parents=True, exist_ok=True)
         # Re-check after mkdir so a pre-existing symlink or concurrent path
@@ -97,8 +99,8 @@ class ArtifactManager:
     def _resolve_under_task(self, task_id: str, category: str, filename: str) -> str:
         safe_name = sanitize_filename(filename)
         dir_path = self._ensure_dir(os.path.join(self.task_dir(task_id), category))
-        target = Path(dir_path, safe_name).resolve(strict=False)
-        self._assert_contained(Path(self.base_dir).resolve(strict=False), target)
+        target = _NATIVE_PATH(dir_path, safe_name).resolve(strict=False)
+        self._assert_contained(_NATIVE_PATH(self.base_dir).resolve(strict=False), target)
         return str(target)
 
     def write_text(self, task_id: str, filename: str, content: str) -> str:
